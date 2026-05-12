@@ -1,0 +1,86 @@
+/* ============================================================
+   Design Tokens — single source of truth for all design values.
+   Override these variables to re-theme the entire application.
+   ============================================================ */
+
+:root {
+  /* ── Base palette ─────────────────────────────────────────── */
+  --color-white:        #ffffff;
+  --color-gray-50:      #f9fafb;
+  --color-gray-100:     #f3f4f6;
+  --color-gray-200:     #e5e7eb;
+  --color-gray-400:     #9ca3af;
+  --color-gray-500:     #6b7280;
+  --color-gray-600:     #4b5563;
+  --color-gray-700:     #374151;
+  --color-gray-800:     #1f2937;
+  --color-gray-900:     #111827;
+  --color-blue-600:     #2563eb;
+
+  /* ── Typography ─────────────────────────────────────────── */
+  --font-family-base:  system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-size-base:    1rem;
+  --font-size-lg:      1.5rem;
+  --font-size-sm:      0.875rem;
+  --font-size-xs:      0.85rem;
+  --font-weight-base:  400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --color-scheme:       light;
+
+  /* ── Spacing ─────────────────────────────────────────────── */
+  --spacing-xs:        0.125rem;
+  --spacing-sm:        0.25rem;
+  --spacing-md:        0.5rem;
+  --spacing-lg:        1rem;
+  --spacing-xl:        1.5rem;
+  --spacing-2xl:       2rem;
+
+  /* ── Border radius ─────────────────────────────────────── */
+  --radius-sm:         0.25rem;
+  --radius-md:         0.5rem;
+  --radius-lg:         0.75rem;
+
+  /* ── Shadows ─────────────────────────────────────────────── */
+  --shadow-md:         0 10px 30px -10px rgba(0, 0, 0, 0.1);
+
+  /* ── Outline ─────────────────────────────────────────────── */
+  --outline-width:     2px;
+  --outline-offset:    2px;
+  --outline-offset-sm: 1px;
+  --outline-offset-neg: -2px;
+
+  /* ── Semantic tokens — app-level ──────────────────────────── */
+  --app-color-bg:       var(--color-gray-50);
+  --app-color-surface:  var(--color-white);
+  --app-color-text:     var(--color-gray-900);
+  --app-color-muted:    var(--color-gray-500);
+  --app-color-subtle:   var(--color-gray-600);
+  --app-color-code-bg:  var(--color-gray-100);
+
+  /* ── Semantic tokens — date picker ────────────────────────── */
+  --dp-color-bg:        var(--color-white);
+  --dp-color-fg:        var(--color-gray-800);
+  --dp-color-muted:     var(--color-gray-400);
+  --dp-color-border:    var(--color-gray-200);
+  --dp-color-hover:     var(--color-gray-100);
+  --dp-color-accent:    var(--color-blue-600);
+  --dp-color-accent-fg: var(--color-white);
+  --dp-color-today:     var(--color-blue-600);
+
+  /* ── Date picker layout & shape ──────────────────────────── */
+  --dp-font-family:     var(--font-family-base);
+  --dp-font-size:       0.875rem;
+  --dp-font-size-sm:    0.75rem;
+  --dp-radius:          0.5rem;
+  --dp-radius-sm:       0.25rem;
+  --dp-spacing:         0.25rem;
+  --dp-shadow:           0 10px 25px -5px rgba(0, 0, 0, 0.1),
+                        0 8px 10px -6px rgba(0, 0, 0, 0.05);
+
+  /* ── Date picker specific sizes ──────────────────────────── */
+  --dp-input-width:     12rem;
+  --dp-popover-width:   18rem;
+  --dp-button-size:     1.75rem;
+  --dp-gap-xs:          2px;
+}
